@@ -55,5 +55,5 @@ python3 scan.py -c "qm"
 Select your customs broker with `-b`. You can use URL as well as IPs. Use `-p` to specify the port you want to use. 
 
 ```bash
-python3 scan.py -b "localhost" -p 1883
+python3 scan.py -b "iot.eclipse.org" -p 1883
 ```
