@@ -13,15 +13,15 @@ python3 scan.py
 
 If you want to provide a specific authentication string, you can use the **parameter** `-a` and the authentication key. 
 
-Please use hexadecimal values. 
+Please use hexadecimal values separated by spaces. 
 
 ```bash
-python3 scan.py -a 0xFF,0xFF,0xFF,0xFF,0xFF,0xFF
+python3 scan.py -a 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF
 ```
 
 ### No authentication-mode
 
-Some RFID-tags like the NTAG213 do NOT use authentication. If you are using one of these tags use the **parameter** `-n` to avoid the authentication process or the execution will fail. 
+Some RFID-tags like the NTAG213 do NOT use authentication. If you are using one of these tags, use the **parameter** `-n` to avoid the authentication process, or the execution will fail. 
 
 ```bash
 python3 scan.py -n
@@ -29,7 +29,7 @@ python3 scan.py -n
 
 ### Custom topic 
 
-Of course you can use a custom topic. 
+Of course, you can use a custom topic. 
 
 Use `-t` to select any topic. 
 
@@ -52,7 +52,7 @@ python3 scan.py -p "qm"
 
 ### Custom Broker
 
-Select your custom broker with `-b`. You can use url as well as IPs. 
+Select your customs broker with `-b`. You can use URL as well as IPs. 
 
 ```bash
 python3 scan.py -b "localhost"
