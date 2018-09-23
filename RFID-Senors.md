@@ -1,4 +1,4 @@
-# Bring up the sensors
+_Bring up the sensors_
 
 ### Starting the script
 
