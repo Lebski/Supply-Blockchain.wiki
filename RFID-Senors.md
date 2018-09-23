@@ -13,10 +13,10 @@ python3 scan.py
 
 If you want to provide a specific authentication string, you can use the **parameter** `-a` and the authentication key. 
 
-Please use hexadecimal values separated by spaces. 
+Please use integer values separated by spaces. 
 
 ```bash
-python3 scan.py -a 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF
+python3 scan.py -a 255 255 255 255 255 255
 ```
 
 ### No authentication-mode
