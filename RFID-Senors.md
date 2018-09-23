@@ -33,13 +33,13 @@ Of course, you can use a custom topic.
 
 Use `-t` to select any topic. 
 
-Use `-p` to use a preselected topic. 
+Use `-c` to use a preselected topic. 
 
 ```bash
 # use your own topic
 python3 scan.py -t "this is my own topic"
 # use predefined topic 
-python3 scan.py -p "qm"
+python3 scan.py -c "qm"
 ```
 * default = "supply/sensor1"
 * assembly = "supply/qmcheck"
@@ -52,8 +52,8 @@ python3 scan.py -p "qm"
 
 ### Custom Broker
 
-Select your customs broker with `-b`. You can use URL as well as IPs. 
+Select your customs broker with `-b`. You can use URL as well as IPs. Use `-p` to specify the port you want to use. 
 
 ```bash
-python3 scan.py -b "localhost"
+python3 scan.py -b "localhost" -p 1883
 ```
