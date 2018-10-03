@@ -2,8 +2,8 @@
 
 Here we will provide all Information to run the Supply-Chain Blockchain demonstrator successfully. 
 
-## Naviagation 
+## Navigation 
 
 * Getting started
-* Chaincode
+* [Chaincode](https://github.com/Lebski/Supply-Blockchain/wiki/Chaincode)
 * [RFID](https://github.com/Lebski/Supply-Blockchain/wiki/RFID-Sensor)
