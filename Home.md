@@ -6,4 +6,4 @@ Here we will provide all Information to run the Supply-Chain Blockchain demonstr
 
 * Getting started
 * Chaincode
-* [RFID](https://github.com/Lebski/Supply-Blockchain/wiki/RFID-Senors)
+* [RFID](https://github.com/Lebski/Supply-Blockchain/wiki/RFID-Sensor)
