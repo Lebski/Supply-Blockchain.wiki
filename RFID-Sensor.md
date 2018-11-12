@@ -43,7 +43,7 @@ python3 scan.py -c "qm"
 ```
 * default = "supply/sensor"
 * shell = "manufacturer/arrival/shell"
-* roof = "manufacturer/arrival/roff"
+* roof = "manufacturer/arrival/roof"
 * create = "manufacturer/createCar"
 * assembly = "manufacturer/assembly"
 * qa = "manufacturer/qualityAssurance"
