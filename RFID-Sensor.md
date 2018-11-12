@@ -41,7 +41,7 @@ python3 scan.py -t "this is my own topic"
 # use predefined topic 
 python3 scan.py -c "qm"
 ```
-* default = "supply/sensor1"
+* default = "supply/sensor"
 * shell = "manufacturer/arrival/shell"
 * roof = "manufacturer/arrival/roff"
 * assembly = "manufacturer/assembly"
