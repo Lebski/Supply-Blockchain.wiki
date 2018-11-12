@@ -42,13 +42,15 @@ python3 scan.py -t "this is my own topic"
 python3 scan.py -c "qm"
 ```
 * default = "supply/sensor1"
-* assembly = "supply/qmcheck"
-* qa = "supply/qacheck"
-* ready = "supply/readyfortransport"
-* transport = "supply/transport"
-* arrived = "supply/arrived" 
-* forsale = "supply/forsale" 
-* sold = "supply/sold" 
+* shell = "manufacturer/arrival/shell"
+* roof = "manufacturer/arrival/roff"
+* assembly = "manufacturer/assembly"
+* qa = "manufacturer/qualityAssurance"
+* arrival = "carrier/arrival"
+* temp = "carrier/transportation/temp"
+* velocity = "carrier/transportation/velocity"
+* dealer = "dealer/arrival"
+* sale = "dealer/sale" 
 
 ### Custom Broker
 
